@@ -5,7 +5,7 @@
     "team_id": "15621223",
     "team_name": "CN Terrassa Juvenil",
     "coach": "Jordi Busquets",
-    "downloaded_at": "2026-12-25T20:27:41.673606",
+    "downloaded_at": "2026-12-26T00:28:58.598693",
     "parser_version": "6.3_calendar_dates"
   },
   "players": [],
@@ -14,6 +14,6 @@
   "last_results": [],
   "ranking": [],
   "rivals_form": {},
-  "last_update": "2026-12-25T21:27:47.060941+01:00",
-  "workflow_run": "4869"
+  "last_update": "2026-12-26T01:29:01.632942+01:00",
+  "workflow_run": "4870"
 }
